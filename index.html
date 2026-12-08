@@ -107,6 +107,26 @@
     image-rendering: pixelated;
   }
   .snoopy-spot {
+    @keyframes walk-left-right {
+    0% {
+      transform: translateX(-35px) translateY(0) scaleX(1);
+    }
+    25% {
+      transform: translateX(0px) translateY(-6px) scaleX(1);
+    }
+    49.9% {
+      transform: translateX(35px) translateY(0) scaleX(1);
+    }
+    50% {
+      transform: translateX(35px) translateY(0) scaleX(-1);
+    }
+    75% {
+      transform: translateX(0px) translateY(-6px) scaleX(-1);
+    }
+    100% {
+      transform: translateX(-35px) translateY(0) scaleX(-1);
+    }
+  }
     position: absolute;
     left: 6%;
     bottom: 6%;
@@ -159,9 +179,11 @@
   .friends { display: flex; gap: 28px; align-items: flex-end; justify-content: center; margin-top: 0; }
   .friends { flex-wrap: wrap; gap: 20px; }
   .friends img { height: auto; image-rendering: pixelated; }
-  .friends .me, .friends .snoopy { width: 140px; }
-  .friends .laptop { width: 120px; }
-  .friends .coffee { width: 70px; }
+  .friends .me {
+    width: 110px;
+    animation: walk-left-right 3.2s linear infinite;
+  }
+  .friends .snoopy { width: 140px; }
 
   /* round pixel art in the Lab Tasks section */
   .tasks-art { right: 4%; top: 50%; margin-top: -165px; width: 360px; }
