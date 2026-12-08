@@ -125,6 +125,14 @@
     display: flex; justify-content: center; gap: 70px; z-index: 1;
   }
   .walkers img { width: 70px; image-rendering: pixelated; }
+  .friends {
+  display: flex; flex-wrap: wrap; gap: 24px;
+  align-items: flex-end; margin-top: 28px;
+}
+.friends img {
+  width: 90px; height: auto;
+  image-rendering: pixelated;
+}
 
   footer { text-align: center; padding: 20px; font-size: 14px; color: var(--maroon); background: var(--bg); }
 
@@ -165,6 +173,10 @@
       <p>I'm Chris Anne Ramos, a 1st-year BSIT (Web Development) student.</p>
       <p>I love Snoopy, good books, iced coffee, and learning how to code.</p>
       <p>This is a place to show my work and I hope you get inspired.</p>
+      <div class="friends">
+  <img src="assets/me.png" alt="me">
+  <img src="assets/snoopy.gif" alt="snoopy">
+</div>
     </div>
     <img class="me-character bounce" src="assets/me.png" alt="Bouncing pixel character">
   </div>
